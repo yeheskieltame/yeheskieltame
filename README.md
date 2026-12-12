@@ -4,7 +4,7 @@
 
 I'm a Web3 builder, developer relations lead and game developer from Yogyakarta, Indonesia. I founded BCC UKDW, I lead BCC Island, a Roblox world where players learn blockchain by playing it, and I'm taking TheBingoFi through phase 3 of GIWA's accelerator. Along the way I've won 8 hackathon awards, three of them first place, and taught Solidity to more than 400 developers.
 
-[Linktree](https://linktr.ee/yeheskieltame) · [LinkedIn](https://www.linkedin.com/in/yeheskiel/) · [X](https://x.com/YeheskielTame) · [CV](Yeheskiel-Yunus-Tame-CV.pdf) · [Play BCC Island](https://www.roblox.com/games/132860799230949/)
+[Website](https://kieltame.tech) · [Linktree](https://linktr.ee/yeheskieltame) · [LinkedIn](https://www.linkedin.com/in/yeheskiel/) · [X](https://x.com/YeheskielTame) · [CV](Yeheskiel-Yunus-Tame-CV.pdf) · [Play BCC Island](https://www.roblox.com/games/132860799230949/)
 
 ## What I'm working on
 
@@ -98,4 +98,4 @@ Bachelor of Informatics at Universitas Kristen Duta Wacana, 2022 to 2026. I've p
 
 ## Find me
 
-[Linktree](https://linktr.ee/yeheskieltame) · [LinkedIn](https://www.linkedin.com/in/yeheskiel/) · [X](https://x.com/YeheskielTame) · [CV](Yeheskiel-Yunus-Tame-CV.pdf) · Communities: [@dutawacana.web3](https://instagram.com/dutawacana.web3) and [@devweb3jogja](https://instagram.com/devweb3jogja)
+[Website](https://kieltame.tech) · [Linktree](https://linktr.ee/yeheskieltame) · [LinkedIn](https://www.linkedin.com/in/yeheskiel/) · [X](https://x.com/YeheskielTame) · [CV](Yeheskiel-Yunus-Tame-CV.pdf) · Communities: [@dutawacana.web3](https://instagram.com/dutawacana.web3) and [@devweb3jogja](https://instagram.com/devweb3jogja)
