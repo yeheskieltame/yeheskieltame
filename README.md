@@ -40,9 +40,9 @@ I'm a Web3 builder, developer relations lead and game developer from Yogyakarta,
 
 **Developer Relations, [Dev Web3 Jogja](https://web3jogja.com/).** December 2025 to now. I connect local developers with Web3 ecosystems through workshops, content and builder programs. On the Web3 University Tour, co-hosted by Binance Academy, BNB Chain and Coinvestasi, I led the hands-on workshops at ITERA, Lampung, on 7 May 2026 for 315 students ([Sindonews](https://edukasi.sindonews.com/read/1714741/211/web3-university-tour-2026-digelar-itera-lampung-ratusan-mahasiswa-belajar-blockchain-1780747607)) and at UNSRAT, Manado, on 21 Oct 2026 for 171 participants ([Metro TV](https://www.metrotvnews.com/read/kM6CgyqZ-industri-web3-buka-peluang-karier-baru-bagi-mahasiswa)).
 
-**Smart Contract Mentor, Indonesia Web3 Hackathon 2026.** I taught Solidity to 400+ participants, from the basics to deploying on BNB Chain with Foundry, plus BNB Agent Studio, for Binance Academy, BNB Chain and Coinvestasi. I co-taught sessions 1 to 4 in July 2026, from a first deploy to an AI agent oracle, and built the event site, [indonesiaweb3hack.xyz](https://indonesiaweb3hack.xyz).
+**Smart Contract Mentor, Indonesia Web3 Hackathon 2026.** I taught Solidity to 400+ participants, from the basics to deploying on BNB Chain with Foundry, plus BNB Agent Studio, for Binance Academy, BNB Chain and Coinvestasi. I co-taught sessions 1 to 4 in July 2026, from a first deploy to an AI agent oracle, and co-built the event site, [indonesiaweb3hack.xyz](https://indonesiaweb3hack.xyz).
 
-**Founder, [BCC UKDW](https://bccukdw.xyz).** The blockchain community at Universitas Kristen Duta Wacana. I led it as president from September 2025 to October 2026, wrote its curriculum on Solidity, smart contract security and DeFi, built its website and study bots, and grew it to 100+ students with partners like MetaMask, Base and Upbit. When the Web3 University Tour opened at UKDW in April 2026, we hosted it and I gave the welcome remarks.
+**Founder, [BCC UKDW](https://bccukdw.xyz).** The blockchain community at Universitas Kristen Duta Wacana. I led it as president from September 2025 to October 2026, wrote its curriculum on Solidity, smart contract security and DeFi, built its website and study bots, and grew it to 100+ students with partners like MetaMask and Base. When the Web3 University Tour opened at UKDW in April 2026, we hosted it and I gave the welcome remarks.
 
 **Fullstack Engineer Intern, PT Horus Technology.** July 2025 to January 2026. I built Vue.js features and Flask backend services, from endpoint design to database work.
 
@@ -67,6 +67,9 @@ I'm a Web3 builder, developer relations lead and game developer from Yogyakarta,
     <td width="50%" valign="top"><a href="https://comacard.xyz/"><img src="assets/comacard.jpg" alt="ComaCard landing page"></a><br><b><a href="https://comacard.xyz/">ComaCard</a></b><br>A card sized by what you've repaid, not what you hold. Built on Creditcoin. 2nd place, BUIDL CTC 2026 Fall.</td>
     <td width="50%" valign="top"><b>Cermin</b><br>Bitcoin banking on Mezo that lets you borrow against BTC, so you can spend stable value without selling your Bitcoin. 1st place, Bitcoin Banking, Mezo Hackathon.<br><br><b>Gridora</b><br>An autonomous trading agent on BNB Chain. 3rd place, Autonomous Trading Agents, BNB Hack.</td>
   </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://simpuru.xyz"><img src="assets/simpuru.jpg" alt="Simpuru landing page"></a><br><b><a href="https://simpuru.xyz">Simpuru</a></b><br>Pay per prompt on Cardano: AI agents buy over x402, check a seller's reputation first, and get refunded from escrow if nothing arrives. <a href="https://x.com/Cardano/status/2108191194379325587">Featured by Cardano</a>.</td>
+  </tr>
 </table>
 
 ## Hackathon awards
@@ -74,12 +77,13 @@ I'm a Web3 builder, developer relations lead and game developer from Yogyakarta,
 - **1st place**, GameFi Track, Mantle Global Hackathon · [OwnaFarm](https://ownafarm.xyz)
 - **1st place**, Bitcoin Banking, Mezo Hackathon · Cermin
 - **1st place**, Octant Track, Synthesis Hackathon · [Tessera](https://yeheskieltame-tessera.hf.space/)
-- **2nd place**, BUIDL CTC 2026 Fall, DoraHacks · [ComaCard](https://comacard.xyz/)
+- **2nd place**, [BUIDL CTC 2026 Fall](https://dorahacks.io/hackathon/buidl-ctc-2026-fall/winner), DoraHacks · [ComaCard](https://comacard.xyz/)
 - **3rd place**, Autonomous Trading Agents, BNB Hack: AI Trading Agent Edition · Gridora
 - **3rd place**, Build on Canton Hackathon · Cermin-RWA
 - **3rd place**, OneHack 2.0 · OneTriangle
 - **Top 3**, Intermediate DeFi, Hedera Hello Future Ascension · OneSafeBet
 - **Accelerator**, phase 3 of [GASOK](https://giwa.io/gasok), GIWA's Web3 incubation and acceleration program · [TheBingoFi](https://www.thebingofi.xyz)
+- **Builder program**, Monthly Builder Winner, Stellar Journey to Mastery by Rise In · BingoChain on Stellar
 
 ## International programs and certificates
 
