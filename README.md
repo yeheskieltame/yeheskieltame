@@ -2,7 +2,7 @@
 
 **I turn hard Web3 ideas into things you can play, use and ship.**
 
-I'm a Web3 builder, developer relations lead and game developer from Yogyakarta, Indonesia. I founded BCC UKDW, I lead BCC Island, a Roblox world where players learn blockchain by playing it, I founded and build TheBingoFi, now in phase 3 of GIWA's accelerator, and I co-founded OwnaFarm. Along the way I've won 8 hackathon awards, three of them first place, and taught Solidity to more than 400 developers.
+I'm a Web3 builder, developer relations lead and game developer from Yogyakarta, Indonesia. I founded BCC UKDW, I lead BCC Island, a Roblox world where players learn blockchain by playing it, I founded and build TheBingoFi, now in phase 3 of GIWA's accelerator, and I co-founded OwnaFarm. Along the way I've won 8 hackathon awards, three of them first place, and taught smart contract development to more than 400 developers.
 
 [Website](https://kieltame.tech) · [Linktree](https://linktr.ee/yeheskieltame) · [LinkedIn](https://www.linkedin.com/in/yeheskiel/) · [X](https://x.com/YeheskielTame) · [CV](Yeheskiel-Yunus-Tame-CV.pdf) · [Play BCC Island](https://www.roblox.com/games/132860799230949/)
 
@@ -40,15 +40,15 @@ I'm a Web3 builder, developer relations lead and game developer from Yogyakarta,
 
 **Developer Relations, [Dev Web3 Jogja](https://web3jogja.com/).** December 2025 to now. I connect local developers with Web3 ecosystems through workshops, content and builder programs. On the Web3 University Tour, co-hosted by Binance Academy, BNB Chain and Coinvestasi, I led the hands-on workshops at ITERA, Lampung, on 7 May 2026 for 315 students ([Sindonews](https://edukasi.sindonews.com/read/1714741/211/web3-university-tour-2026-digelar-itera-lampung-ratusan-mahasiswa-belajar-blockchain-1780747607)) and at UNSRAT, Manado, on 21 Oct 2026 for 171 participants ([Metro TV](https://www.metrotvnews.com/read/kM6CgyqZ-industri-web3-buka-peluang-karier-baru-bagi-mahasiswa)).
 
-**Smart Contract Mentor, Indonesia Web3 Hackathon 2026.** I taught Solidity to 400+ participants, from the basics to deploying on BNB Chain with Foundry, plus BNB Agent Studio, for Binance Academy, BNB Chain and Coinvestasi. I co-taught sessions 1 to 4 in July 2026, from a first deploy to an AI agent oracle, and co-built the event site, [indonesiaweb3hack.xyz](https://indonesiaweb3hack.xyz).
+**Smart Contract Mentor, Indonesia Web3 Hackathon 2026.** I taught smart contract development to 400+ participants, from the basics to deploying on BNB Chain with Foundry, plus BNB Agent Studio, for Binance Academy, BNB Chain and Coinvestasi. I co-taught sessions 1 to 4 in July 2026, from a first deploy to an AI agent oracle, and co-built the event site, [indonesiaweb3hack.xyz](https://indonesiaweb3hack.xyz).
 
-**Founder, [BCC UKDW](https://bccukdw.xyz).** The blockchain community at Universitas Kristen Duta Wacana. I led it as president from September 2025 to October 2026, wrote its curriculum on Solidity, smart contract security and DeFi, built its website and study bots, and grew it to 100+ students with partners like MetaMask and Base. When the Web3 University Tour opened at UKDW in April 2026, we hosted it and I gave the welcome remarks.
+**Founder, [BCC UKDW](https://bccukdw.xyz).** The blockchain community at Universitas Kristen Duta Wacana. I led it as president from September 2025 to October 2026, wrote its curriculum on smart contract development, security and DeFi, built its website and study bots, and grew it to 100+ students with partners like MetaMask and Base. When the Web3 University Tour opened at UKDW in April 2026, we hosted it and I gave the welcome remarks.
 
 **Fullstack Engineer Intern, PT Horus Technology.** July 2025 to January 2026. I built Vue.js features and Flask backend services, from endpoint design to database work.
 
-**Machine Learning Cohort, Bangkit Academy.** August to December 2024. A career program by Google, GoTo, Tokopedia and Traveloka. I graduated after building an Android waste management app with an image classification model inside.
+**Machine Learning Cohort, Bangkit Academy.** September 2024 to February 2025. A career program by Google, GoTo, Tokopedia and Traveloka. I graduated after building an Android waste management app with an image classification model inside.
 
-**Management Creator, Permata Ibu Pertiwi.** January 2023 to January 2024. An education community for children of former Indonesian migrant workers. I ran its social media, designed its graphics and edited its event videos.
+**Management Creator, Permata Ibu Pertiwi.** January to December 2023. An education community for children of former Indonesian migrant workers. I ran its social media, designed its graphics and edited its event videos.
 
 **Documentation and Publication Coordinator, UKM Taekwondo UKDW.** January 2023 to December 2024. I led the team that publishes the club's competition results and promotion.
 
